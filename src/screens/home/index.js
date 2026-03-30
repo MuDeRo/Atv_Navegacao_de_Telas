@@ -23,7 +23,7 @@ export default function Home() { //mesmo nome da página
         <Text style={styles.descricao}>Empresa dedicadas ao projeto, fabricação, montagem e comercialização de aparelhos que utilizam energia elétrica e componentes eletrônicos</Text>
         
       <TouchableOpacity onPress={() => navigation.navigate('Contato')} style={styles.buttonContato}> 
-        <Text style={styles.buttonText}>Ir para os Contato</Text> 
+        <Text style={styles.buttonText}>Ir para os Contatos</Text> 
       </TouchableOpacity>
 
       <TouchableOpacity onPress={() => navigation.navigate('Produtos')} style={styles.buttonProdutos}> 
